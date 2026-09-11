@@ -1,0 +1,2 @@
+Tool,TP,FP,FN,TN,Recall %,FPR %,Precision %,Accuracy %,F1 %
+Snyk_Code,168,72,284,706,37.17,9.25,70.00,71.06,48.55
