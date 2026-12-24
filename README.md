@@ -111,10 +111,6 @@ Phase 2 should use the same broad reporting principles as Phase 1 while adapting
 
 Unlike Phase 1, a real-world scan cannot be scored responsibly from tool output alone. A finding that is not present in the reference dataset is not automatically a false positive, because the reference dataset may be incomplete. Likewise, a vulnerability must be tied to the scanned revision before it can be counted as a true positive or false negative.
 
-#### Current status
-
-Phase 1 contains raw scan results, ground truth, analysis scripts, and scorecards. Phase 2 currently contains the designated artifact directories but does not yet contain documented real-world scan outputs, repository manifests, or a validated vulnerability dataset. Therefore, this repository does not currently claim real-world precision, recall, or cross-tool performance results.
-
 ## Repository Layout
 
 - `data/owasp_benchmark/`: Phase 1 ground truth, raw SARIF results, and scorecards
